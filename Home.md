@@ -17,4 +17,4 @@ For your libraries to be usable in eclipseArduino properly you need to follow th
 
 //Section explaining the theory behind the attitude estimators
 
-The future will bring code for the alti IMU
+The future will bring code for the alti IMU and output to use the python visualization software linked by pololu. 
