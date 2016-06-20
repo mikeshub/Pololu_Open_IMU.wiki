@@ -18,8 +18,8 @@ https://github.com/pololu/lsm6-arduino
 
 https://github.com/pololu/lis3mdl-arduino
 
-The current state of the project uses the "Mahoney" filter. 
+The current state of the project uses the "Mahoney" filter. I am going to add to the project the "Madgwick" filter for use with the 32 bit boards. I will also add a basic attitude estimator for the 10dof units.
 
-The future will bring code for the alti IMU, support for the newer IMU boards, and output to use the python visualization software linked by pololu. 
+The future will bring code for the alti IMU.
 
 To get the due to work with arduinoEclipse I had to add an environment variable that was A.TOOLS.BOSSAC.SERIAL.PORT.FILE with the value ${JANTJE.COM_PORT}
