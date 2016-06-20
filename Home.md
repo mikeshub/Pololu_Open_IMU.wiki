@@ -1,6 +1,6 @@
 Welcome to the Pololu_Open_IMU wiki!
 
-I highly recommend not using the arduino "IDE" any more. Instead, use eclipse and have access to modern programming technologies like auto completion and integrated code management. Though there are some speed bumps. 
+I recommend not using the arduino IDE any more. I have moved to this:
 
 http://eclipse.baeyens.it/
 
