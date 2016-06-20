@@ -18,6 +18,15 @@ https://github.com/pololu/lsm6-arduino
 
 https://github.com/pololu/lis3mdl-arduino
 
-The current state of the project uses the "Mahoney" filter. I am going to add to the project the "Madgwick" filter for use with the 32 bit boards. I also plan add a basic attitude estimator for the 10dof units as well as integral feedback for the standard Madgwick filter.
+The current state of the project uses the Mahoney filter. I am going to add to the project the Madgwick filter for use with the 32 bit boards. I also plan add a basic attitude estimator for the 10dof units as well as integral feedback for the standard Madgwick filter.
 
-To get the due to work with arduinoEclipse I had to add an environment variable that was A.TOOLS.BOSSAC.SERIAL.PORT.FILE with the value ${JANTJE.COM_PORT}
+To get the DUE to work with arduinoEclipse I had to add an environment variable that was A.TOOLS.BOSSAC.SERIAL.PORT.FILE with the value ${JANTJE.COM_PORT}
+
+I used this program to generate the ellipsoid fit for the magnetometer:
+
+https://sites.google.com/site/sailboatinstruments1/home
+
+For the accelerometer the offset of each axis is 1/2 * (max + min) . The scale factor is 9.8 / (max - offset) which will be use for the coming altimeter. The filter normalizes the measurement vectors.
+
+Use the defines to output the magnetometer readings needed for the ellipsoid fit and accelerometer readings for the max and min values.
+
