@@ -22,6 +22,14 @@ The current state of the project uses the Mahoney filter. I am going to add to t
 
 To get the DUE to work with arduinoEclipse I had to add an environment variable that was A.TOOLS.BOSSAC.SERIAL.PORT.FILE with the value ${JANTJE.COM_PORT}
 
+window -> preferences -> C/C++ -> Build Variables -> Add 
+
+Variable name: A.TOOLS.BOSSAC.SERIAL.PORT.FILE
+
+Type: String
+
+Value: ${JANTJE.COM_PORT}
+
 I used this program to generate the ellipsoid fit for the magnetometer:
 
 https://sites.google.com/site/sailboatinstruments1/home
