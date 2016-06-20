@@ -1,6 +1,6 @@
 Welcome to the Pololu_Open_IMU wiki!
 
-I highly recommend not using the arduino "IDE" any more. Instead, use eclipse and have access to modern programming technologies like auto completion and integrated code management. 
+I highly recommend not using the arduino "IDE" any more. Instead, use eclipse and have access to modern programming technologies like auto completion and integrated code management. Though there are some speed bumps. 
 
 http://eclipse.baeyens.it/
 
@@ -14,11 +14,12 @@ https://github.com/pololu/lsm303-arduino
 
 https://github.com/pololu/lsm303-arduino
 
-//coming soon the drivers for the newer ICs
+https://github.com/pololu/lsm6-arduino
 
+https://github.com/pololu/lis3mdl-arduino
 
-//Section describing the layout of the sketch
-
-//Section explaining the theory behind the attitude estimators
+The current state of the project uses the "Mahoney" filter. 
 
 The future will bring code for the alti IMU, support for the newer IMU boards, and output to use the python visualization software linked by pololu. 
+
+To get the due to work with arduinoEclipse I had to add an environment variable that was A.TOOLS.BOSSAC.SERIAL.PORT.FILE with the value ${JANTJE.COM_PORT}
